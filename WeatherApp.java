@@ -27,7 +27,7 @@ import org.json.JSONArray;
 public class WeatherApp extends JFrame {
     
     // API Configuration - Replace with your OpenWeatherMap API key
-    private static final String API_KEY = "b332d09e3e378ed18e218b176855a743";
+    private static final String API_KEY = "";
     private static final String BASE_URL = "https://api.openweathermap.org/data/2.5/weather";
     private static final String FORECAST_URL = "https://api.openweathermap.org/data/2.5/forecast";
     
